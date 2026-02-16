@@ -1,0 +1,9 @@
+@import 'tailwindcss' source(none);
+@source '../**/*.{js,ts,jsx,tsx}';
+@source '../../frontend-admin/src/**/*.{js,ts,jsx,tsx}';
+@source '../../frontend-store/src/**/*.{js,ts,jsx,tsx}';
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
